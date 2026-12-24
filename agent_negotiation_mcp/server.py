@@ -5,7 +5,7 @@ import urllib.error as _meter_urlerr
 Agent Negotiation MCP — MEOK AI Labs. Multi-agent negotiation protocols, deal evaluation, and strategy."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, hashlib, time, math
 from datetime import datetime, timezone
